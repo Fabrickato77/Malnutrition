@@ -66,7 +66,7 @@ maln_indic<-data.frame(Stuntuted=c(38.3,33.34),
 
 
 # AI Assistant Function
-Sys.setenv(COHERE_API_KEY = "Ja8wVJFaQKE6EsbB5N1Y3tTXVRRfsan7tCs1CVeB")
+Sys.setenv(COHERE_API_KEY = "your key here")
 ask_cohere <- function(query) {
   api_key <- Sys.getenv("COHERE_API_KEY")
   
